@@ -57,6 +57,8 @@
 | 2016 | 量子力学 | 第 3 题 | 半直线散射、硬壁位移、方势阱匹配与低能相位抵消 | [查看题解](2016/Quantum-Mechanics/Problem-3.pdf) |
 | 2016 | 热力学与统计力学 | 第 4 题 | 二能级系统、微正则与正则系综、负温度及 Bose–Fermi 态计数 | [查看题解](2016/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2015 | 力学 | 第 1 题 | 圆柱滑动与纯滚动、拉格朗日乘子与脱离条件 | [查看题解](2015/Mechanics/Problem-1.pdf) |
+| 2015 | 电磁学 | 第 2 题 | 磁偶极矩、磁标势与轨道抗磁性 | [查看题解](2015/Electromagnetism/Problem-2.pdf) |
+| 2015 | 量子力学 | 第 3 题 | 谐振子升降算符、经典禁区概率与半谐振子 | [查看题解](2015/Quantum-Mechanics/Problem-3.pdf) |
 
 ## 分类约定
 
