@@ -65,6 +65,7 @@
 | 2014 | 量子力学 | 第 3 题 | 自旋 1/2、Larmor 进动、旋转磁场与 Rabi 振荡 | [查看题解](2014/Quantum-Mechanics/Problem-3.pdf) |
 | 2014 | 热力学与统计力学 | 第 4 题 | 卡诺定理、可逆热泵、COP 与 Clausius 不等式 | [查看题解](2014/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2013 | 力学 | 第 1 题 | 轴对称曲面上的质点、开普勒定律与径向小振动 | [查看题解](2013/Mechanics/Problem-1.pdf) |
+| 2013 | 电磁学 | 第 2 题 | 运动电子、位移电流、坡印廷能流与相对论电磁场 | [查看题解](2013/Electromagnetism/Problem-2.pdf) |
 
 ## 分类约定
 
