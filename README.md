@@ -69,6 +69,7 @@
 | 2013 | 量子力学 | 第 3 题 | 无限深势阱、重力束缚态、Airy 函数与中子能级 | [查看题解](2013/Quantum-Mechanics/Problem-3.pdf) |
 | 2013 | 热力学与统计力学 | 第 4 题 | 经典气体、Mayer 函数、巨正则系综与第二维里系数 | [查看题解](2013/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2012 | 力学 | 第 1 题 | 旋转磁场中的双线圈转子、滑差与功率平衡 | [查看题解](2012/Mechanics/Problem-1.pdf) |
+| 2012 | 电磁学 | 第 2 题 | 导体电磁波、趋肤效应与低频磁场穿透 | [查看题解](2012/Electromagnetism/Problem-2.pdf) |
 
 ## 分类约定
 
