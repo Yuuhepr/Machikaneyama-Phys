@@ -70,6 +70,7 @@
 | 2013 | 热力学与统计力学 | 第 4 题 | 经典气体、Mayer 函数、巨正则系综与第二维里系数 | [查看题解](2013/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2012 | 力学 | 第 1 题 | 旋转磁场中的双线圈转子、滑差与功率平衡 | [查看题解](2012/Mechanics/Problem-1.pdf) |
 | 2012 | 电磁学 | 第 2 题 | 导体电磁波、趋肤效应与低频磁场穿透 | [查看题解](2012/Electromagnetism/Problem-2.pdf) |
+| 2012 | 量子力学 | 第 3 题 | 变分法、双势阱、非正交基底与隧穿劈裂 | [查看题解](2012/Quantum-Mechanics/Problem-3.pdf) |
 
 ## 分类约定
 
