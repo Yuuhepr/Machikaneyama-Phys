@@ -74,6 +74,7 @@
 | 2012 | 热力学与统计力学 | 第 4 题 | 二能级系统、Schottky 比热与绝热冷却 | [查看题解](2012/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2011 | 力学 | 第 1 题 | 复摆、转动惯量、阻尼与平衡稳定性 | [查看题解](2011/Mechanics/Problem-1.pdf) |
 | 2011 | 电磁学 | 第 2 题 | 同轴电缆、电报方程、TEM 波与电阻衰减 | [查看题解](2011/Electromagnetism/Problem-2.pdf) |
+| 2011 | 量子力学 | 第 3 题 | 中心势、径向方程、球形方势阱与束缚态阈值 | [查看题解](2011/Quantum-Mechanics/Problem-3.pdf) |
 
 ## 分类约定
 
