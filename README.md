@@ -1,6 +1,6 @@
 # Machikaneyama-Phys
 
-大阪大学物理学大学院入试过去问的个人题解与复习笔记，已完成 2011–2027 年共 17 年、68 道题的整理，并继续补充其他年份。
+大阪大学物理学大学院入试过去问的个人题解与复习笔记，已完成 2010–2027 年共 18 年、72 道题的整理，并继续补充其他年份。
 
 题解按「年份 → 科目」分类，逐题更新。
 
@@ -78,7 +78,8 @@
 | 2011 | 热力学与统计力学 | 第 4 题 | 经典轨道磁性、Bohr–van Leeuwen 定理与 Landau 抗磁性 | [查看题解](2011/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2010 | 力学 | 第 1 题 | 空心圆柱、摩擦力矩、纯滚动约束与小振动 | [查看题解](2010/Mechanics/Problem-1.pdf) |
 | 2010 | 电磁学 | 第 2 题 | 等离子体介电率、菲涅耳反射、倏逝波与电离层探测 | [查看题解](2010/Electromagnetism/Problem-2.pdf) |
-| 2010 | 量子力学 | 第 3 题 | 三维量子谐振子、Einstein 模型、零点能与热膨胀 | [查看题解](2010/Quantum-Mechanics/Problem-3.pdf) |
+| 2010 | 热力学与统计力学 | 第 3 题 | 三维量子谐振子、Einstein 模型、零点能与热膨胀 | [查看题解](2010/Thermodynamics-and-Statistical-Mechanics/Problem-3.pdf) |
+| 2010 | 量子力学 | 第 4 题 | 谐振子升降算符、二阶微扰与均匀电场中的能级平移 | [查看题解](2010/Quantum-Mechanics/Problem-4.pdf) |
 
 ## 分类约定
 
@@ -88,5 +89,7 @@
 | 电磁学 | `Electromagnetism` |
 | 量子力学 | `Quantum-Mechanics` |
 | 热力学与统计力学 | `Thermodynamics-and-Statistical-Mechanics` |
+
+题号保留原卷顺序：2010 年第 3 题为热力学与统计力学，第 4 题为量子力学。
 
 单题 PDF 的路径统一为 `年份/科目/Problem-题号.pdf`。对应目录随题解上传逐步建立。
