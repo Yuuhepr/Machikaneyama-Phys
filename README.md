@@ -78,6 +78,7 @@
 | 2011 | 热力学与统计力学 | 第 4 题 | 经典轨道磁性、Bohr–van Leeuwen 定理与 Landau 抗磁性 | [查看题解](2011/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
 | 2010 | 力学 | 第 1 题 | 空心圆柱、摩擦力矩、纯滚动约束与小振动 | [查看题解](2010/Mechanics/Problem-1.pdf) |
 | 2010 | 电磁学 | 第 2 题 | 等离子体介电率、菲涅耳反射、倏逝波与电离层探测 | [查看题解](2010/Electromagnetism/Problem-2.pdf) |
+| 2010 | 量子力学 | 第 3 题 | 三维量子谐振子、Einstein 模型、零点能与热膨胀 | [查看题解](2010/Quantum-Mechanics/Problem-3.pdf) |
 
 ## 分类约定
 
