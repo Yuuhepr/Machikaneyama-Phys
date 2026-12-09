@@ -76,6 +76,7 @@
 | 2011 | 电磁学 | 第 2 题 | 同轴电缆、电报方程、TEM 波与电阻衰减 | [查看题解](2011/Electromagnetism/Problem-2.pdf) |
 | 2011 | 量子力学 | 第 3 题 | 中心势、径向方程、球形方势阱与束缚态阈值 | [查看题解](2011/Quantum-Mechanics/Problem-3.pdf) |
 | 2011 | 热力学与统计力学 | 第 4 题 | 经典轨道磁性、Bohr–van Leeuwen 定理与 Landau 抗磁性 | [查看题解](2011/Thermodynamics-and-Statistical-Mechanics/Problem-4.pdf) |
+| 2010 | 力学 | 第 1 题 | 空心圆柱、摩擦力矩、纯滚动约束与小振动 | [查看题解](2010/Mechanics/Problem-1.pdf) |
 
 ## 分类约定
 
